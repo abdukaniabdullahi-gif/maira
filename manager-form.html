@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manager | Form</title>
+    <link rel="stylesheet" href="school-templete.css">
+    <script src="/jquery-4.0.0.min.js"></script>
+</head>
+
+<body>
+
+    <header class="top-header">
+        <div class="header-left">
+            <button id="menu-toggle" class="menu-btn">☰</button>
+            <div class="logo">S</div>
+            <h1 class="school-name">School Management</h1>
+        </div>
+        <div class="header-right">
+            <a href="login.html" class="logout-btn">Logout</a>
+        </div>
+    </header>
+
+    <div class="container">
+        <nav class="sidebar">
+            <ul class="nav-links">
+                <li><a href="index.html">Dashboard</a></li>
+
+                <div>
+                    <li><a class="dropdown-label" href="forms.html" id="hello">FORMS</a></li>
+                </div>
+                <div>
+                    <ul class="submenu" id="hello1">
+                        <li><a href="student-form.html">Student Form</a></li>
+                        <li><a href="teacher-form.html">Teacher Form</a></li>
+                        <li><a href="manager-form.html">Manager Form</a></li>
+                        <li><a href="finance-form.html">Finance Form</a></li>
+                        <li><a href="attendence-form.html">Attendance Form</a></li>
+                    </ul>
+                </div>
+
+                <li> <a href="reports.html" class="dropdown-label" id="hi">REPORTS</a></li>
+                <ul class="submenu" id="hi1">
+                    <li><a href="student-report.html">Student Report</a></li>
+                    <li><a href="finance-report.html">Finance Report</a></li>
+                    <li><a href="attendence-report.html">Attendance Report</a></li>
+                </ul>
+            </ul>
+        </nav>
+
+
+
+        <div class="main-content">
+            <div class="form-wrapper">
+                <div class="form-title">
+                    <h2>Manager Registration Form</h2>
+                    <p>Diiwaangelinta maamulayaasha nidaamka iyo madaxda qaybaha.</p>
+                </div>
+
+                <form action="#" method="POST" class="manager-registration-form">
+
+                    <div class="section-header">Basic Information</div>
+                    <div class="form-grid">
+                        <div class="input-field">
+                            <label>Full Name</label>
+                            <input type="text" placeholder="Magaca maamulaha oo buuxa" required>
+                        </div>
+                        <div class="input-field">
+                            <label>Employee ID</label>
+                            <input type="text" placeholder="Tusaale: MGR-501" required>
+                        </div>
+                        <div class="input-field">
+                            <label>Email Address</label>
+                            <input type="email" placeholder="manager@school.com" required>
+                        </div>
+                        <div class="input-field">
+                            <label>Phone Number</label>
+                            <input type="tel" placeholder="061xxxxxxx" required>
+                        </div>
+                    </div>
+
+                    <div class="section-header">Job Role & Responsibilities</div>
+                    <div class="form-grid">
+                        <div class="input-field">
+                            <label>Management Role</label>
+                            <select required>
+                                <option value="">Dooro Booska...</option>
+                                <option value="Principal">Principal (Maamulaha Guud)</option>
+                                <option value="Vice Principal">Vice Principal</option>
+                                <option value="HOD">Head of Department (HOD)</option>
+                                <option value="HR Manager">HR Manager</option>
+                                <option value="Admin">System Admin</option>
+                            </select>
+                        </div>
+                        <div class="input-field">
+                            <label>Department</label>
+                            <select required>
+                                <option value="">Dooro Qaybta...</option>
+                                <option value="Academic">Academic</option>
+                                <option value="Finance">Finance</option>
+                                <option value="Administration">Administration</option>
+                                <option value="Examination">Examination</option>
+                            </select>
+                        </div>
+                        <div class="input-field">
+                            <label>Employment Type</label>
+                            <select required>
+                                <option value="Full-time">Full-time</option>
+                                <option value="Contract">Contract</option>
+                            </select>
+                        </div>
+                        <div class="input-field">
+                            <label>Office Number</label>
+                            <input type="text" placeholder="Tusaale: Office A-12">
+                        </div>
+                    </div>
+
+                    <div class="section-header">System Credentials</div>
+                    <div class="form-grid">
+                        <div class="input-field">
+                            <label>Username</label>
+                            <input type="text" placeholder="Username-ka nidaamka" required>
+                        </div>
+                        <div class="input-field">
+                            <label>Password</label>
+                            <input type="password" placeholder="Password adag" required>
+                        </div>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="reset" class="btn-clear">Nadiifi</button>
+                        <button type="submit" class="btn-save">Diiwaangeli Maamulaha</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+   <script src="school-java.js"> </script>
+
+</body>
+
+</html>

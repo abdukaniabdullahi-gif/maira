@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Finance | Form</title>
+    <link rel="stylesheet" href="school-templete.css">
+    <script src="/jquery-4.0.0.min.js"></script>
+</head>
+
+<body>
+
+    <header class="top-header">
+        <div class="header-left">
+            <button id="menu-toggle" class="menu-btn">☰</button>
+            <div class="logo">S</div>
+            <h1 class="school-name">School Management</h1>
+        </div>
+        <div class="header-right">
+            <a href="login.html" class="logout-btn">Logout</a>
+        </div>
+    </header>
+
+    <div class="container">
+        <nav class="sidebar">
+            <ul class="nav-links">
+                <li><a href="index.html">Dashboard</a></li>
+
+                <div>
+                    <li><a class="dropdown-label" href="forms.html" id="hello">FORMS</a></li>
+                </div>
+                <div>
+                    <ul class="submenu" id="hello1">
+                        <li><a href="student-form.html">Student Form</a></li>
+                        <li><a href="teacher-form.html">Teacher Form</a></li>
+                        <li><a href="manager-form.html">Manager Form</a></li>
+                        <li><a href="finance-form.html">Finance Form</a></li>
+                        <li><a href="attendence-form.html">Attendance Form</a></li>
+                    </ul>
+                </div>
+
+                <li> <a href="reports.html" class="dropdown-label" id="hi">REPORTS</a></li>
+                <ul class="submenu" id="hi1">
+                    <li><a href="student-report.html">Student Report</a></li>
+                    <li><a href="finance-report.html">Finance Report</a></li>
+                    <li><a href="attendence-report.html">Attendance Report</a></li>
+                </ul>
+            </ul>
+        </nav>
+
+
+        <div class="main-content">
+            <div class="form-wrapper">
+                <div class="form-title">
+                    <h2>School Finance / Fee Payment</h2>
+                    <p>Diiwaangeli lacag bixinta ardayda iyo dakhliga kale ee iskuulka.</p>
+                </div>
+
+                <form action="#" method="POST" class="finance-form">
+
+                    <div class="section-header">Student & Payer Information</div>
+                    <div class="form-grid">
+                        <div class="input-field">
+                            <label>Student Name / ID</label>
+                            <input type="text" placeholder="Magaca ama ID-ga Ardayga" required>
+                        </div>
+                        <div class="input-field">
+                            <label>Class/Grade</label>
+                            <select required>
+                                <option value="">Dooro Fasalka...</option>
+                                <option value="Grade 1">Grade 1</option>
+                                <option value="Grade 2">Grade 2</option>
+                                <option value="Grade 3">Grade 3</option>
+                                <option value="Grade 4">Grade 4</option>
+                                <option value="Grade 5">Grade 5</option>
+                                <option value="Grade 6">Grade 6</option>
+                                <option value="Grade 7">Grade 7</option>
+                                <option value="Grade 8">Grade 8</option>
+                                <option value="form 1">Form 1</option>
+                                <option value="form 2">Form 2</option>
+                                <option value="form 3">Form 3</option>
+                                <option value="form 4">Form 4</option>
+                            </select>
+                        </div>
+                        <div class="input-field">
+                            <label>Parent / Payer Name</label>
+                            <input type="text" placeholder="Magaca qofka lacagta bixinaya" required>
+                        </div>
+                        <div class="input-field">
+                            <label>Date of Payment</label>
+                            <input type="date" required>
+                        </div>
+                    </div>
+
+                    <div class="section-header">Payment Details</div>
+                    <div class="form-grid">
+                        <div class="input-field">
+                            <label>Fee Type & Nooca Lacagta</label>
+                            <select required>
+                                <option value="">Dooro Nooca...</option>
+                                <option value="Tuition">Tuition Fee / Lacagta Waxbarashada</option>
+                                <option value="Transport">Transport Fee / Gaadhiga</option>
+                                <option value="Registration">Admission / Registration</option>
+                                <option value="exam">Exam / Fee</option>
+                            </select>
+                        </div>
+                        <div class="input-field">
+                            <label>Amount to Pay $</label>
+                            <input type="number" placeholder="Cadadka lacagta (Tusaale: 50)" required>
+                        </div>
+                        <div class="input-field">
+                            <label>Payment Method</label>
+                            <select required>
+                                <option value="EVC Plus">EVC Plus</option>
+                                <option value="eDahab">eDahab</option>
+                                <option value="Cash">Kaash / Cash</option>
+                                <option value="Bank Transfer">Bank Transfer</option>
+                            </select>
+                        </div>
+                        <div class="input-field">
+                            <label>Reference / Transaction ID</label>
+                            <input type="text" placeholder="Tusaale: TXN88220011">
+                        </div>
+                    </div>
+
+                    <div class="section-header">Additional Notes</div>
+                    <div class="form-grid">
+                        <div class="input-field full-width">
+                            <label>Description</label>
+                            <input type="text" placeholder="Faahfaahin dheeri ah haddii ay jirto...">
+                        </div>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="reset" class="btn-clear">Nadiifi</button>
+                        <button type="submit" class="btn-save">Xaqiiji Lacag Bixinta</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+     <script src="school-java.js"> </script>
+
+</body>
+
+</html>
